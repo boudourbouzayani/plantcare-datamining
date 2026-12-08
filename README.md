@@ -92,7 +92,7 @@ PlantCare_DataMining/
 **Prérequis :** Python 3.13, Git.
 
 ```bash
-git clone <LIEN_DU_DEPOT>
+git clone https://github.com/boudourbouzayani/plantcare-datamining.git
 cd PlantCare_DataMining
 python -m venv .venv
 .venv\Scripts\activate          # Windows
