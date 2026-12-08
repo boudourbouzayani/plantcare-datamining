@@ -1,0 +1,17 @@
+# Environnement Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Données (trop volumineuses)
+dataset/
+data/raw/
+*.zip
+
+# Fichiers système / éditeur
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
